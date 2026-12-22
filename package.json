@@ -12,7 +12,7 @@
   "engines": { "node": ">=20" },
   "dependencies": {
     "busboy": "^1.6.0",
-    "plist": "^3.1.0",
+    "plist": "^5.0.1",
     "bplist-parser": "^0.3.2",
     "yauzl": "^3.2.0"
   }
